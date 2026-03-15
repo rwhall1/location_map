@@ -1,0 +1,50 @@
+name: location_map
+description: Show your location on an OpenStreetMap canvas. Supports Web and Android.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: '>=3.10.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Localizations (forces US English UI regardless of device locale)
+  flutter_localizations:
+    sdk: flutter
+
+  # OpenStreetMap tile rendering (latest stable)
+  flutter_map: ^6.2.1
+
+  # Coordinate/geometry types used by flutter_map
+  latlong2: ^0.9.0
+
+  # Geolocator – cross-platform GPS (Android + Web)
+  geolocator: ^11.1.0
+
+  # Permission handling (Android / iOS)
+  permission_handler: ^11.4.0
+
+  # HTTP for Nominatim geocoding search
+  http: ^1.2.0
+
+  # Riverpod state management
+  flutter_riverpod: ^2.6.1
+
+  # Icons
+  cupertino_icons: ^1.0.6
+
+  # URL launcher (OSM attribution)
+  url_launcher: ^6.2.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.2
+  build_runner: ^2.5.4
+  riverpod_generator: ^2.6.5
+
+flutter:
+  uses-material-design: true

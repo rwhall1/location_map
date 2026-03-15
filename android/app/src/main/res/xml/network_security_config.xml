@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  android/app/src/main/res/xml/network_security_config.xml
+
+  Allows HTTPS connections to all OSM tile servers.
+  Cleartext (plain HTTP) is disabled – all tile URLs use HTTPS.
+  Reference this from AndroidManifest.xml via:
+    android:networkSecurityConfig="@xml/network_security_config"
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+    <!-- OSM tile domains (allow HTTPS) -->
+    <domain-config cleartextTrafficPermitted="false">
+        <domain includeSubdomains="true">tile.openstreetmap.org</domain>
+        <domain includeSubdomains="true">tile.openstreetmap.fr</domain>
+        <domain includeSubdomains="true">tile-cyclosm.openstreetmap.fr</domain>
+        <domain includeSubdomains="true">tile.opentopomap.org</domain>
+    </domain-config>
+</network-security-config>
